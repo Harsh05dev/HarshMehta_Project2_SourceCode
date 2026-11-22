@@ -8,6 +8,8 @@ where.
 
 Author: Harsh Mehta
 
+**GitHub:** https://github.com/Harsh05dev/HarshMehta_Project2_SourceCode
+
 ## What you need
 
 All you need is Python 3.8 or newer. There are no outside libraries to install,
@@ -29,7 +31,7 @@ systems the command is `python3` instead of `python`.
    just have the zip, unzip it anywhere and skip this step.
 
    ```
-   git clone <your-repository-url>
+   git clone https://github.com/Harsh05dev/HarshMehta_Project2_SourceCode.git
    ```
 
 2. Open a terminal and move into the source code folder (the one that holds
